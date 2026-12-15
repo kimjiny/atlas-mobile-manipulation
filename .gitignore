@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+.env
+*.ckpt
+*.pt
+*.pth
+*.usd
+*.usdz
+*.zip
+results/raw/
+media/raw/
+assets/downloads/
